@@ -1,0 +1,7 @@
+table,th,td{
+    border-collapse: seperate;
+    border:1px solid black
+}
+h2{
+    margin-left: 250px;
+}
