@@ -1,0 +1,32 @@
+table, th, td {
+    border: 1px solid black; 
+    border-collapse: collapse; 
+  }
+  thead{
+    background-color: lightgray;
+    color:red;
+  }
+  h2{
+    margin-left: 400px;
+  }
+  table{
+    margin-left: 320px;
+  }
+  .subtotal{
+    background-color: lightgray;
+    color:red;
+
+
+  }
+  .tax{
+    background-color: lightgray;
+    color:red;
+
+  }
+  .total{
+    background-color: lightgray;
+    color:red;
+
+  }
+  
+  
