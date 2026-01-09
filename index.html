@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    .container{
+        background-color: rgba(187, 172, 38, 0.171);
+        padding: 1px auto;
+        margin-bottom: 1px  auto;
+    }
+    .green-button{
+        background-color: green;
+    }
+    .link{
+        margin-left: 700px;
+    }
+    .checkbox11{
+        margin-left: 102px;
+    }
+    
+
+.form  { display: table;      }
+p     { display: table-row;  }
+label { display: table-cell; }
+input { display: table-cell; }
+
+
+
+
+    
+    
+    
+    
+    
+    
+
+</style>
+<body>
+    
+
+    <form class="container">
+        <a class="link" href="Student Registration Form" onclick="registrationalert()">Student Registration Form</a><br><br>
+       <p> <label>First Name : </label>
+       <input type="text" placeholder="Enter Your first name" required autofocus style="width: 650px;"><br><br></p>
+        <p><label>Last Name : </label>
+        <input type="text" placeholder="Enter Your last name" required style="width: 650px;"><br><br></p>
+        <p><label>Email : </label>
+        <input type="email" placeholder="it should contain @ "required style="width:650px;" ><br><br></p>
+        <p><label>Mobile : </label>
+        <input type="tel" placeholder="only 10 digits are allowed " pattern="[0-9]{10}" style="width: 650px;" required><br><br></p>
+        <p><label>Gender :</label>
+        <input type="radio" name="Gender" required>Male</input>
+        <input type="radio" name="Gender">Female<br><br></p>
+        <p><label>Date of birth : </label>
+        <input type="date" required style="width: 650px;"><br><br></p>
+        <p><label>Address : </label>
+        <textarea rows="6" style="width: 650px;"></textarea><br><br></p>
+        <p><label>City :</label>
+        <input type="text" required style="width: 650px;"><br><br></p>
+        <p><label>Area pin :</label>
+        <input type="tel" pattern="[0-9]{6}" required style="width : 650px"><br><br></p>
+        <p><label>State : </label>
+        <input type="text" required style="width: 650px;"><br><br></p>
+        <p><label>Qualification :</label>
+        <select>
+            
+            <option value="">select qualification </option>
+            <option required>ssc</option>
+            <option>Hsc</option>
+            <option>Bachelor Degree</option>
+            <option>Master degree</option>
+        </select><br><br></p>
+        <p><label>Specialization : </label>
+        <input type="checkbox" name="Specialization" required>Computer science</input><br>
+        <div class ="checkbox11">
+        <input type="checkbox" name="Specialization" >Information Technology </input><br>
+        <input type="checkbox" name="Specialization">Computer Architecture</input><br>
+        <input type="checkbox" name="Specialization">Tele communication</input><br><br></div></p>
+        <p><label>Password :</label>
+        <input type="password" min="8" max="16" required style="width:650px"><br><br></p>
+        <p><button class= "green-button" type="submit" name="register" value="register">register</button></p>
+
+
+
+
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+        
+
+
+
+
+
+
+
+    </form>
+    
+<script>
+    function registrationalert(){
+        alert("enter your details : ")
+    }
+</script>
+</html>
+</body>
+</html>
