@@ -1,0 +1,90 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #A0D2DB; /* Light blue background as in image */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+.calculator-container {
+    padding: 20px;
+}
+
+.instruction {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.calculator-body {
+    background-color: #f2f2f2; /* Light grey background for the calculator body */
+    border-radius: 8px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.19), 0 6px 6px rgba(0, 0, 0, 0.23);
+    overflow: hidden;
+    width: 320px; /* Standard calculator width */
+}
+
+.calculator-display {
+    background-color: #333333; /* Dark background for the display area */
+    color: #fff;
+    padding: 20px;
+    text-align: right;
+    font-size: 2.5rem;
+}
+
+.display-text {
+    /* Matches the '0' alignment from the image */
+    display: inline-block; 
+}
+
+.calculator-keys {
+    display: grid;
+    /* 4 columns of equal width */
+    grid-template-columns: repeat(4, 1fr); 
+    grid-gap: 1px; /* Minimal gap between buttons */
+    background-color: #e0e0e0; /* Match gap color to body background */
+}
+
+.calculator-keys button {
+    padding: 20px;
+    font-size: 1.2rem;
+    border: none;
+    background-color: #fff; /* White background for number buttons */
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.calculator-keys button:hover {
+    background-color: #ddd;
+}
+
+.key--operator {
+    background-color: #eee; /* Lighter grey for operator buttons */
+}
+
+.key--operator:hover {
+    background-color: #ddd;
+}
+
+.key--equals {
+    background-color: #ff7043; /* Orange color for the equals button */
+    color: white;
+    /* Starts at the current row (row 2 of the grid), spans 3 rows down */
+    grid-row: 2 / span 4; 
+    grid-column: 4; /* Stays in the 4th column */
+}
+
+.key--equals:hover {
+    background-color: #E65100;
+}
+
+.key--zero {
+    /* Spans the first two columns in its row */
+    grid-column: span 1; 
+    text-align: left;
+    padding-left: 35px; /* Adjust padding for visual alignment */
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Update Table Without New Row</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      margin-top: 20px;
+      width: 60%;
+    }
+    table, th, td {
+      border: 1px solid #000;
+      padding: 8px;
+      text-align: center;
+    }
+    button {
+      background-color: rgba(173,216,230,0.5);
+    }
+  </style>
+</head>
+<body>
+
+<form id="myForm">
+  <fieldset>
+    <legend>Submit Form</legend>
+
+    <label>Firstname:</label><br>
+    <input type="text" id="firstname" required><br><br>
+
+    <button type="submit" name="action" value="submit1">Submit1</button>
+    <button type="submit" name="action" value="submit2">Submit2</button>
+  </fieldset>
+</form>
+
+<table id="dataTable">
+  <tr>
+    <th>Firstname</th>
+    <th>Submitted Via</th>
+  </tr>
+  <tr>
+    <td id="fnameCell"></td>
+    <td id="actionCell"></td>
+  </tr>
+</table>
+
+<script>
+document.getElementById("myForm").addEventListener("submit", function (e) {
+  e.preventDefault();
+
+  const firstname = document.getElementById("firstname").value;
+  const action = e.submitter.value;
+
+  document.getElementById("fnameCell").innerText = firstname;
+  document.getElementById("actionCell").innerText =
+    action === "submit1" ? "Submit1" : "Submit2";
+
+  document.getElementById("firstname").value = "";
+});
+</script>
+
+</body>
+</html>

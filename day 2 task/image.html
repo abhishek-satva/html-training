@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Allow Only if Image</title>
+    <style>
+        .outer-box {
+            border: 2px solid black;
+            width: 650px;
+            margin: 20px auto;
+            padding: 15px;
+        }
+
+        .inner-box {
+            border: 1px solid black;
+            margin-bottom: 30px;
+        }
+
+        .heading {
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            padding: 10px;
+            border-bottom: 1px solid black;
+        }
+
+        table {
+            width: 100%;
+            padding: 10px;
+        }
+
+        button {
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="outer-box">
+
+    
+    <div class="inner-box">
+        <div class="heading">Allow Only if Image</div>
+
+        <table>
+            <tr>
+                <td>Select Image:</td>
+                <td><input type="file" id="file1"></td>
+            </tr>
+            <tr>
+                <td>
+                    <button onclick="checkImage('file1','result1')">Upload</button>
+                </td>
+            </tr>
+            <tr>
+                <td id="result1"></td>
+            </tr>
+        </table>
+    </div>
+
+   
+        
+
+<script>
+function checkImage(fileId, resultId) {
+    const fileInput = document.getElementById(fileId);
+    const result = document.getElementById(resultId);
+
+    if (fileInput.files.length === 0) {
+        result.innerHTML = "Please select a file";
+        return;
+    }
+
+    const file = fileInput.files[0];
+
+    if (file.type.startsWith("image/")) {
+        const type = file.type.split('/')[1];
+        result.innerHTML = "File is Image<br>File type = " + type;
+    } else {
+        result.innerHTML = "File is Not Image";
+    }
+}
+</script>
+
+</body>
+</html>

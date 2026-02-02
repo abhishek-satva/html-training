@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTML5 Form Validation</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        form {
+            width: 600px;
+        }
+
+        label {
+            font-size: 13px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 6px;
+            margin-bottom: 12px;
+            border: 1px solid #999;
+            box-sizing: border-box;
+        }
+
+        input:invalid {
+            border: 2px solid red;
+        }
+
+        input:valid {
+            border: 1px solid #999;
+        }
+
+        .hint {
+            font-size: 11px;
+            color: #444;
+            margin-top: -10px;
+            margin-bottom: 8px;
+        }
+
+        button {
+            padding: 6px 12px;
+            font-size: 13px;
+        }
+    </style>
+</head>
+<body>
+
+<h3>HTML5 Form Validation</h3>
+
+<form>
+
+    <label>First Name:</label>
+    <input type="text" placeholder="Enter First Name" required>
+
+    <label>Last Name:</label>
+    <input type="text" placeholder="Enter Last Name" required>
+
+    <label>Email:</label>
+    <input type="email" placeholder="Enter Email" required>
+
+    <label>Age:</label>
+    <input type="number" placeholder="Enter Age" min="1" max="120" required>
+
+    <label>LinkedIn Profile Link:</label>
+    <input type="url" placeholder="Enter LinkedIn Link" required>
+
+    <label>Number between 10 & 20:</label>
+    <input type="number" placeholder="Enter Number between 10 & 20" min="10" max="20" required>
+
+    <label>
+        Password (With 1 Number, 1 UpperCase, 1 LowerCase with 5 Min length):
+    </label>
+    <input type="password"
+           placeholder="Enter Password"
+           pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{5,}"
+           required>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+</body>
+</html>

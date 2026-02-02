@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seminar Schedule</title>
+    
+    <style>
+        table {
+            border-collapse: seperate;
+            width: 100%;
+            border: 1px solid black;
+        }
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: left;
+            vertical-align: middle;
+        }
+        .center-text {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <table>
+        <thead>
+            <tr>
+                
+                <th colspan="4" class="center-text">Seminar</th>
+            </tr>
+            <tr>
+                <!-- Day spans rows below it -->
+                <th rowspan="2">Day</th>
+                <!-- Schedule spans two columns -->
+                <th colspan="2" class="center-text">Schedule</th>
+                <!-- Topic spans rows below it -->
+                <th rowspan="2" class="center-text">Topic</th>
+            </tr>
+            <tr>
+                <!-- Second level headers -->
+                <th>Begin</th>
+                <th>End</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <!-- Monday data -->
+                <td rowspan="2">Monday</td>
+                <td>8:00 a.m.</td>
+                <td>5:00 p.m.</td>
+                <td>Introduction to XML</td>
+            </tr>
+            <tr>
+                <!-- Monday second topic data -->
+                <td></td>
+                <td></td>
+                <td>Validity: DTD and Relax NG</td>
+            </tr>
+            <tr>
+                <!-- Tuesday data -->
+                <td rowspan="3">Tuesday</td>
+                <td>8:00 a.m.</td>
+                <td>11:00 a.m.</td>
+                <td rowspan="3">Xpath</td>
+            </tr>
+            <tr>
+                <!-- Tuesday second schedule row -->
+                <td>11:00 a.m.</td>
+                <td>2:00 p.m.</td>
+            </tr>
+            <tr>
+                <!-- Tuesday third schedule row -->
+                <td>2:00 p.m.</td>
+                <td>5:00 p.m.</td>
+            </tr>
+            <tr>
+                <!-- Wednesday data -->
+                <td>Wednesday</td>
+                <td>8:00 a.m.</td>
+                <td>12:00 a.m.</td>
+                <td>XSL Formatting Objects</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>

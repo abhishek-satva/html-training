@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Add Customer</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .modal {
+            width: 400px;
+            background: #ffffff;
+            border: 1px solid #000;
+        }
+
+        .modal-header {
+            padding: 10px;
+            border-bottom: 1px solid #000;
+            font-weight: bold;
+        }
+
+        .modal-body {
+            padding: 15px;
+        }
+
+        .row {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .field {
+            flex: 1;
+        }
+
+        label {
+            display: block;
+            font-size: 13px;
+            margin-bottom: 5px;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 6px;
+            border: 1px solid #000;
+            resize: none;
+        }
+
+        textarea {
+            height: 80px;
+        }
+
+        .modal-footer {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+            padding: 15px;
+        }
+
+        .btn {
+            padding: 6px 20px;
+            border: 1px solid #000;
+            background: #fff;
+            cursor: pointer;
+        }
+
+        .btn-save {
+            background: #cfe6b8;
+        }
+    </style>
+</head>
+<body>
+
+    
+    
+
+<div class="modal">
+    <div class="modal-header">Add customer</div>
+<form>
+    <div class="modal-body">
+        <div class="row">
+            <div class="field">
+                <label>Name</label>
+                <input type="text" required>
+            </div>
+            <div class="field">
+                <label>Company name</label>
+                <input type="text" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label>Email</label>
+                <input type="email" required> 
+            </div>
+            <div class="field">
+                <label>Mobile number</label>
+                <input type="tel" pattern="[0-9]{10}" minlength="10" required>
+            </div>
+        </div>
+
+        <div class="field">
+            <label>Address</label>
+            <textarea required minlength="7"></textarea>
+        </div>
+    </div>
+
+    <div class="modal-footer">
+        <button class="btn">Cancel</button>
+        <button class="btn btn-save">Save</button>
+    </div>
+</div>
+</form>
+
+</body>
+</html>

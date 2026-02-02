@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Customer UI</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: #ffffff;
+        }
+
+        .container {
+            display: flex;
+            height: 100vh;
+            border: 1px solid #000;
+        }
+
+        /* Sidebar */
+        .sidebar {
+            width: 200px;
+            border-right: 1px solid #000;
+        }
+
+        .sidebar .logo {
+            padding: 20px;
+            border-bottom: 1px solid #000;
+            font-weight: bold;
+        }
+
+        .sidebar .menu {
+            padding: 15px;
+            border-bottom: 1px solid #000;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .sidebar .menu.active {
+            background: #cfeff2;
+        }
+
+        /* Main */
+        .main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Header */
+        .header {
+            height: 60px;
+            border-bottom: 1px solid #000;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .admin {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .admin-circle {
+            width: 30px;
+            height: 30px;
+            border: 1px solid #000;
+            border-radius: 50%;
+        }
+
+        /* Content */
+        .content {
+            padding: 20px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+        }
+
+        /* Actions */
+        .actions {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 15px;
+        }
+
+        .left-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .search {
+            position: relative;
+        }
+
+        .search input {
+            padding: 6px 30px 6px 10px;
+            border: 1px solid #000;
+        }
+
+        .search::after {
+            content: "🔍";
+            position: absolute;
+            right: 8px;
+            top: 5px;
+            font-size: 14px;
+        }
+
+        select {
+            padding: 6px;
+            border: 1px solid #000;
+        }
+
+        .add-btn {
+            background: #cfe6b8;
+            border: 1px solid #000;
+            padding: 6px 12px;
+            cursor: pointer;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #000;
+            padding: 8px;
+            font-size: 14px;
+            
+        }
+
+        th {
+            font-weight: bold;
+        }
+
+        .active {
+            color: green;
+            font-weight: bold;
+        }
+
+        .inactive {
+            color: red;
+            font-weight: bold;
+        }
+
+        .icons {
+            display: flex;
+            gap: 10px;
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: flex-end;
+            gap: 5px;
+            margin-top: 20px;
+        }
+
+        .page {
+            border: 1px solid #000;
+            padding: 4px 8px;
+        }
+    </style>
+</head>
+<body>
+
+    
+    
+
+<div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">Logo</div>
+        <div class="menu active">Customer</div>
+        <div class="menu">Invoice</div>
+        <div class="menu">Report</div>
+    </div>
+
+    <!-- Main -->
+    <div class="main">
+        <!-- Header -->
+        <div class="header">
+            <div class="admin">
+                <div class="admin-circle"></div>
+                <span>Super Admin</span>
+            </div>
+        </div>
+
+        <!-- Content -->
+        <div class="content">
+            <h2>Customer</h2>
+
+            <div class="actions">
+                <div class="left-actions">
+                    <div class="search">
+                        <input type="text" placeholder="Search">
+                    </div>
+                    <select>
+                        <option>Status</option>
+                        <option>active</option>
+                        <option>status</option>
+                        <option>inactive</option>
+
+                    </select>
+                </div>
+                
+
+                <button class="add-btn">+ Add Customer</button>
+                
+
+                
+
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Companyname</th>
+                        <th>Email</th>
+                        <th>Mobile number</th>
+                        <th>status</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td></td><td></td><td></td><td></td>
+                        <td class="active">active</td>
+                        <td class="icons">✏️ 🗑️</td>
+                    </tr>
+                    <tr>
+                        <td></td><td></td><td></td><td></td>
+                        <td class="inactive">Inactive</td>
+                        <td class="icons">✏️ 🗑️</td>
+                    </tr>
+                    <tr><td></td><td></td><td></td><td></td><td></td><td class="icons">✏️ 🗑️</td></tr>
+                    <tr><td></td><td></td><td></td><td></td><td></td><td class="icons">✏️ 🗑️</td></tr>
+                    <tr><td></td><td></td><td></td><td></td><td></td><td class="icons">✏️ 🗑️</td></tr>
+                </tbody>
+            </table>
+
+            <div class="pagination">
+                <div class="page">◀</div>
+                <div class="page">1</div>
+                <div class="page">2</div>
+                <div class="page">3</div>
+                <div class="page">4</div>
+                <div class="page">5</div>
+                <div class="page">6</div>
+                <div class="page">▶</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

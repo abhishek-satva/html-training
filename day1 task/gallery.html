@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Gallery</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+        }
+
+        .gallery-container {
+            width: 90%;
+            margin: 20px auto;
+            background-color: #b7d3e0;
+            padding: 10px;
+            border: 1px solid #7aa6c2;
+        }
+
+        .gallery-title {
+            text-align: center;
+            font-weight: bold;
+            color: #003366;
+            margin-bottom: 10px;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 12px;
+        }
+
+        .gallery-item {
+            background-color: #cfe3ee;
+            padding: 5px;
+            border: 1px solid #7aa6c2;
+            text-align: center;
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border: 2px solid #3a78c2;
+        }
+    </style>
+</head>
+<body>
+
+<div class="gallery-container">
+    <div class="gallery-title">
+        Thumbnails for images in the below images
+    </div>
+
+    <div class="gallery">
+        <!-- Row 1 -->
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?1"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?2"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?3"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?4"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?5"></div>
+
+        <!-- Row 2 -->
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?6"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?7"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?8"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?9"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?10"></div>
+
+        <!-- Row 3 -->
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?11"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?12"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?13"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?14"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?15"></div>
+
+        <!-- Row 4 -->
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?16"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?17"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?18"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?19"></div>
+        <div class="gallery-item"><img src="https://picsum.photos/300/200?20"></div>
+    </div>
+</div>
+
+</body>
+</html>

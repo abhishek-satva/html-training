@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Working Editor Modal</title>
+
+<!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+.modal-header {
+  background-color: #7dbce3;
+  color: #fff;
+}
+
+.editor-toolbar {
+  border-bottom: 1px solid #ddd;
+  padding: 8px 10px;
+}
+
+.editor-toolbar button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  margin-right: 10px;
+  cursor: pointer;
+  color: #555;
+}
+
+.editor-toolbar button:hover {
+  color: #0d6efd;
+}
+
+.editor {
+  min-height: 220px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  font-size: 14px;
+  overflow-y: auto;
+}
+</style>
+</head>
+
+<body class="p-4">
+
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#editorModal">
+  Open Editor
+</button>
+
+<div class="modal fade" id="editorModal" tabindex="-1">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+
+      <!-- Header -->
+      <div class="modal-header">
+        <h5 class="modal-title">Modal title</h5>
+        <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+      </div>
+
+      <!-- Toolbar -->
+      <div class="editor-toolbar">
+        <button onmousedown="return false" onclick="format('bold')">
+          <i class="bi bi-type-bold"></i>
+        </button>
+
+        <button onmousedown="return false" onclick="format('italic')">
+          <i class="bi bi-type-italic"></i>
+        </button>
+
+        <button onmousedown="return false" onclick="format('underline')">
+          <i class="bi bi-type-underline"></i>
+        </button>
+
+        <button onmousedown="return false" onclick="format('insertUnorderedList')">
+          <i class="bi bi-list-ul"></i>
+        </button>
+
+        <button onmousedown="return false" onclick="format('justifyLeft')">
+          <i class="bi bi-text-left"></i>
+        </button>
+
+        <button onmousedown="return false" onclick="format('justifyCenter')">
+          <i class="bi bi-text-center"></i>
+        </button>
+
+        <button onmousedown="return false" onclick="format('justifyRight')">
+          <i class="bi bi-text-right"></i>
+        </button>
+
+        <button onmousedown="return false" onclick="insertLink()">
+          <i class="bi bi-link-45deg"></i>
+        </button>
+      </div>
+
+      <!-- Body -->
+      <div class="modal-body">
+        <div id="editor" class="editor" contenteditable="true">
+          Select text and use toolbar buttons.
+        </div>
+      </div>
+
+      <!-- Footer -->
+      <div class="modal-footer">
+        <button class="btn btn-outline-secondary" data-bs-dismiss="modal">
+          Close
+        </button>
+        <button class="btn btn-primary" onclick="saveContent()">
+          Save changes
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function format(command) {
+  document.getElementById("editor").focus();
+  document.execCommand(command, false, null);
+}
+
+function insertLink() {
+  const url = prompt("Enter URL");
+  if (url) {
+    document.getElementById("editor").focus();
+    document.execCommand("createLink", false, url);
+  }
+}
+
+function saveContent() {
+  const content = document.getElementById("editor").innerHTML;
+  console.log("Saved Content:", content);
+  alert("Content saved successfully!");
+}
+</script>
+
+</body>
+</html>

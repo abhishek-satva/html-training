@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Add Invoice</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    background: #f4f4f4;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Modal */
+.modal {
+    width: 430px;
+    background: #fff;
+    border: 1px solid #000;
+}
+
+.modal-header {
+    padding: 10px;
+    border-bottom: 1px solid #000;
+    font-weight: bold;
+}
+
+.modal-body {
+    padding: 15px;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.field {
+    flex: 1;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+/* Inputs */
+input, textarea, select {
+    width: 100%;
+    padding: 6px;
+    border: 1px solid #000;
+    font-size: 13px;
+    background: #fff;
+}
+
+textarea {
+    height: 70px;
+    resize: none;
+}
+
+/* Remove custom arrows completely */
+select {
+    appearance: auto;
+}
+
+/* Footer */
+.modal-footer {
+    padding: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn {
+    padding: 6px 22px;
+    border: 1px solid #000;
+    background: #fff;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.btn-save {
+    background: #cfe6b8;
+}
+</style>
+</head>
+
+<body>
+    
+
+<form class="modal" id="invoiceForm">
+
+    <div class="modal-header">Add invoice</div>
+
+    <div class="modal-body">
+
+        <div class="row">
+            <div class="field">
+                <label>Number</label>
+                <input type="text" required>
+            </div>
+
+            <div class="field">
+                <label>Customer</label>
+                <select required>
+                    <option value="">Select customer</option>
+                    <option>Customer A</option>
+                    <option>Customer B</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label>Date</label>
+                <input type="date" required>
+            </div>
+
+            <div class="field">
+                <label>Due date</label>
+                <input type="date" required>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label>QTY</label>
+                <select required>
+                    <option value="">Select qty</option>
+                    <option>1</option>
+                    <option>2</option>
+                    <option>5</option>
+                    <option>10</option>
+                </select>
+            </div>
+
+            <div class="field">
+                <label>Rate</label>
+                <input type="number" required>
+            </div>
+        </div>
+
+        <div class="field">
+            <label>Description</label>
+            <textarea required minlength="5"></textarea>
+        </div>
+
+    </div>
+
+    <div class="modal-footer">
+        <button type="button" class="btn" onclick="resetForm()">Cancel</button>
+        <button type="submit" class="btn btn-save">Save</button>
+    </div>
+</form>
+
+<script>
+document.getElementById("invoiceForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    alert("Invoice added successfully!");
+    this.reset();
+});
+
+function resetForm() {
+    document.getElementById("invoiceForm").reset();
+}
+</script>
+
+</body>
+</html>

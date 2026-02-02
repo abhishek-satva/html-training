@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>New Customer</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  background: #f5f6f7;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background: #2f3b3f;
+  color: #fff;
+  height: 100vh;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar li {
+  padding: 12px 20px;
+  font-size: 14px;
+}
+
+.sidebar .active {
+  background: #1abc9c;
+}
+
+/* Submenu */
+.submenu {
+  background: #36474f;
+}
+
+.submenu li {
+  padding: 10px 40px;
+  font-size: 13px;
+}
+
+.submenu .active {
+  background: #2196f3;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 30px 40px;
+}
+
+h2 {
+  margin-top: 0;
+  font-weight: 500;
+}
+
+/* Form rows */
+.form-row {
+  display: grid;
+  grid-template-columns: 180px auto;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.form-row input,
+.form-row select {
+  padding: 7px 8px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  margin-right: 10px;
+}
+
+.small-input {
+  width: 140px;
+}
+
+/* Actions */
+.actions {
+  margin-top: 25px;
+  margin-left: 180px;
+}
+
+button {
+  padding: 7px 18px;
+  border: none;
+  font-size: 13px;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+.save {
+  background: #1abc9c;
+  color: #fff;
+}
+
+.cancel {
+  background: #e0e0e0;
+  margin-left: 10px;
+}
+</style>
+</head>
+
+<body>
+
+
+<div class="sidebar">
+  <ul>
+    <li>Dashboard</li>
+    <li>Items</li>
+    <li>Banking</li>
+
+    <li class="active">Sales</li>
+    <ul class="submenu">
+      <li class="active">Customers</li>
+      <li>Retainer Invoices</li>
+      <li>Invoices</li>
+      <li>Payments Received</li>
+      <li>Recurring Invoices</li>
+      <li>Credit Notes</li>
+    </ul>
+
+    <li>Time Tracking</li>
+    <li>E-Way Bills</li>
+    <li>GST Filing</li>
+  </ul>
+</div>
+
+
+<div class="content">
+  <h2>New Customer</h2>
+
+  <form>
+
+    
+    <div class="form-row">
+      <label>Customer Type</label>
+      <div>
+        <input type="radio" name="type" required> Business
+        &nbsp;&nbsp;&nbsp;
+        <input type="radio" name="type"> Individual
+      </div>
+    </div>
+
+
+    <div class="form-row">
+      <label>Primary Contact</label>
+      <div>
+        <select class="small-input" required>
+          <option value="">Salutation</option>
+          <option>Mr.</option>
+          <option>Ms.</option>
+        </select>
+
+        <input type="text" placeholder="First Name" required autofocus>
+        <input type="text" placeholder="Last Name" required>
+      </div>
+    </div>
+
+    
+    <div class="form-row">
+      <label>Company Name</label>
+      <input type="text" required>
+    </div>
+
+    
+    <div class="form-row">
+      <label>Customer Display Name</label>
+      <input type="text" required>
+    </div>
+
+    
+    <div class="form-row">
+      <label>Customer Email</label>
+      <input type="email" required>
+    </div>
+
+    
+    <div class="form-row">
+      <label>Customer Phone</label>
+      <div>
+        <input type="tel" placeholder="Work Phone" pattern="[0-9]{10}" required>
+        <input type="tel" placeholder="Mobile" pattern="[0-9]{10}">
+      </div>
+    </div>
+
+    
+    <div class="form-row">
+      <label>Website</label>
+      <input type="url">
+    </div>
+
+    
+    <div class="actions">
+      <button class="save" type="submit">Save</button>
+      <button class="cancel" type="reset">Cancel</button>
+    </div>
+
+  </form>
+</div>
+
+</body>
+</html>

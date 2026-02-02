@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html form </title>
+</head>
+<body>
+    <form>
+        <fieldset>
+        <legend>Enter Your Information </legend>
+        <label for="first name">Enter first name : </label><br>
+        <input type="text" id="first name" name="first name" onfocus="myFunction(this.id)"><br><!--(form event)html onfocus event-->
+
+        <label for="last name">Enter last name : </label><br>
+        <input type="text" id="last name" name="last name" onkeydown="myFunction1()"><br><!--(keyboard event)html onkeydown attribute-->
+        <label for="email ">Enter email : </label><br>
+        <input type="email" id="email" name="email"><br>
+        <label for="password ">Enter password : </label><br>
+        <input type="password" id="password" name="password"><br><br>
+        <textarea name="message" rows="10" cols="30">enter your interest area.</textarea><br>
+        <p>select your interest domain</p>
+        <input type="radio" id="web development" name="fav_language" value="web development">
+        <label for="web development">web development</label><br>
+        <input type="radio" id="ai-ml" name="fav_language" value="ai-ml">
+        <label for="ai-ml">ai-ml</label><br>
+        <input type="radio" id="marketing" name="fav_language" value="marketing">
+        <label for="marketing">marketing</label><br><br>
+
+
+
+        
+            
+
+
+
+        <!-- <input type="submit" value="Submit"><br> -->
+        <button onclick="myFunction2()">Click me</button><!--(mouse event)html onclick attribute -->
+        <p id="demo"></p>
+        <p>A function is triggered when the button is clicked. The function outputs some text in a p element with id="demo".</p>
+
+        <P>html on copy attribute.</P>
+        <input type="text" oncopy="myFunction3()" value="Try to copy this text"><!--html on copy attribute.
+        -->
+        <p id="demo1"></p>
+
+
+        <p>Open the details.</p>
+        <details ontoggle="myFunction4()"><!-- html ontoggle attribute-->
+            <summary>Copyright 2026.</summary>
+            <p> All Rights Reserved.</p>
+            <p>all rights are reserved by company.</p>
+            </details>
+
+
+
+        </fieldset>
+<script>
+        function myFunction(x) {
+            document.getElementById(x).style.background = "yellow";}
+            </script>
+            <script>
+                function myFunction1(x){
+                    alert("You pressed a key inside the input field");
+
+                }
+            </script>
+            <script>
+                function myFunction2(X){
+                    document.getElementById("demo").innerHTML = "Hello World";
+
+
+                }
+            </script>
+            <script>
+                function myFunction3(x){
+                    document.getElementById("demo1").innerHTML = "You copied text!"
+
+
+                }
+            </script>
+            <script>
+                function myFunction4(x){
+                    alert("The ontoggle event occured");
+
+
+                }
+            </script>
+
+            
+        </form>
+        <p>html links(absolute url) </p>
+        <a href="https://www.google.com/" target="_blank">Google</a><br>
+        <a href="https://www.youtube.com/" target="_blank">youtube</a><br>
+        <p>html links(relative url) </p>
+        <p><a href="https://www.vecteezy.com/free-png/html">HTML Images</a></p>
+
+
+
+</body>
+</html>
