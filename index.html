@@ -7,7 +7,7 @@
 </head>
 <style>
     .container{
-        background-color: rgba(187, 172, 38, 0.171);
+        background-color: lightgrey;
         padding: 1px auto;
         margin-bottom: 1px  auto;
     }
@@ -16,31 +16,17 @@
     }
     .link{
         margin-left: 700px;
+        color:brown;
     }
     .checkbox11{
-        margin-left: 102px;
+        margin-left: 100px;
     }
-    
-
 .form  { display: table;      }
 p     { display: table-row;  }
 label { display: table-cell; }
 input { display: table-cell; }
-
-
-
-
-    
-    
-    
-    
-    
-    
-
 </style>
 <body>
-    
-
     <form class="container">
         <a class="link" href="Student Registration Form" onclick="registrationalert()">Student Registration Form</a><br><br>
        <p> <label>First Name : </label>
@@ -57,7 +43,7 @@ input { display: table-cell; }
         <p><label>Date of birth : </label>
         <input type="date" required style="width: 650px;"><br><br></p>
         <p><label>Address : </label>
-        <textarea rows="6" style="width: 650px;"></textarea><br><br></p>
+        <textarea rows="6" style="width: 650px;" pattern="[a-zA-Z\d\s,.'-#/]"></textarea><br><br></p>
         <p><label>City :</label>
         <input type="text" required style="width: 650px;"><br><br></p>
         <p><label>Area pin :</label>
@@ -82,34 +68,7 @@ input { display: table-cell; }
         <p><label>Password :</label>
         <input type="password" min="8" max="16" required style="width:650px"><br><br></p>
         <p><button class= "green-button" type="submit" name="register" value="register">register</button></p>
-
-
-
-
-
-        
-
-
-
-
-
-
-
-
-
-
-
-
-        
-
-
-
-
-
-
-
     </form>
-    
 <script>
     function registrationalert(){
         alert("enter your details : ")

@@ -17,28 +17,20 @@
     </style>
 </head>
 <body>
-   
    <div class="download"> <h4>click on download for git pdf download</h4>
     <a href="GIT Tasks.pdf" download="GIT Tasks Document">Download</a><br><br></div>
  <div class="file">  <label for="fileinput">Choose file : </label>
-    
     <input type="file" id="fileInput" accept=".csv,.xls,.xlsx" required></div><br>
    <div class="button"> <button type="submit" onclick="validateFile()">upload</button></div>
    <script>
-            
             function validateFile() {
             const fileInput = document.getElementById('fileInput');
             const file = fileInput.files[0];
-
             if (file) {
                 const fileName = file.name;
-                
                 const allowedExtensions = /(\.csv|\.xls|\.xlsx)$/i;
-
                 if (allowedExtensions.test(fileName)) {
                     alert('File is a valid Excel or CSV file.');
-                
-                    
                 } else {
                     alert('Error: Please select a valid Excel file (.csv, .xls, or .xlsx).');
                     
@@ -49,6 +41,5 @@
             }
         }
    </script>
-    
  </body>
 </html>
